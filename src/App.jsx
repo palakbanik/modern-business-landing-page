@@ -1,5 +1,8 @@
+import CompanyLogo from "./components/CompanyLogo";
+import Feature from "./components/Feature";
 import Hero from "./components/Hero";
 import Navbar from "./components/Navbar";
+import PurposeSection from "./components/PurposeSection";
 
 const App = () => {
     return (
@@ -8,6 +11,9 @@ const App = () => {
             <div className="overflow-hidden">
                 <Navbar />
                 <Hero />
+                <CompanyLogo />
+                <PurposeSection />
+                <Feature />
             </div>
         </main>
     );
